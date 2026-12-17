@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ТОВ «ІНГУЛ ЕНЕРДЖИ» — зберігання енергії</title>
+<meta name="description" content="ТОВ «ІНГУЛ ЕНЕРДЖИ»: СЕС 1 529,28 кВт з установками зберігання енергії 2 556 кВт, Миколаївська область. Ліцензія НКРЕКП №1799. Інформація та документи.">
+<style>
+  :root{
+    --deep:#1d3f72; --deep-2:#2a5fa8; --emerald:#2f6fc0; --lime:#3a8ee6; --lime-2:#62a8f0;
+    --ink:#1f2d3d; --muted:#66768a; --line:#d9dfe7; --paper:#f3f5f8; --white:#fff;
+    --silver:#e6eaf0; --silver-2:#c9d1dc; --steel:#8a97a8;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:linear-gradient(180deg,#f7f9fb 0%,#eef1f5 100%);line-height:1.6}
+  .sans,nav,.btn,.tag,.doc,.tabs,.search,.kv,.foot{font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+
+  /* Top bar */
+  .topbar{background:linear-gradient(90deg,#dfe4ea,#f1f3f6,#dfe4ea);color:#3d4d61;font-size:13px;border-bottom:1px solid var(--silver-2)}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:7px;padding-bottom:7px}
+  .topbar a{text-decoration:none}
+  nav{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--deep)}
+  .brand svg{width:40px;height:40px}
+  .brand b{display:block;font-size:18px;letter-spacing:.5px}
+  .brand small{display:block;font-size:12px;color:var(--muted)}
+  nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+  nav ul a{text-decoration:none;font-size:15px;color:var(--deep);padding:6px 0;border-bottom:2px solid transparent}
+  nav ul a:hover{border-color:var(--lime)}
+  @media (max-width:760px){nav ul{display:none}}
+
+  /* Hero — split */
+  .hero{display:grid;grid-template-columns:1.15fr .85fr;min-height:440px}
+  .hero-text{background:linear-gradient(135deg,#ffffff 0%,#eef2f7 60%,#e2e8f0 100%);color:var(--ink);padding:70px 8% 70px max(22px,calc((100vw - 1120px)/2 + 22px))}
+  .hero-text .tag{display:inline-block;border:1px solid var(--lime);color:var(--lime);font-size:13px;padding:4px 12px;border-radius:3px;letter-spacing:.5px}
+  .hero-text h1{font-size:clamp(32px,4.6vw,52px);line-height:1.12;margin:20px 0 16px;font-weight:normal;color:var(--deep)}
+  .hero-text h1 em{font-style:normal;color:var(--lime)}
+  .hero-text p{font-size:18px;color:var(--muted);max-width:520px;margin:0 0 30px}
+  .btn{display:inline-block;background:var(--lime);color:#fff;font-weight:700;text-decoration:none;padding:13px 26px;border-radius:3px;font-size:15px}
+  .btn:hover{background:var(--deep-2)}
+  .btn.line{background:transparent;color:var(--deep);border:1px solid var(--silver-2);margin-left:10px}
+  .hero-art{background:linear-gradient(160deg,#cfd8e3 0%,#aebccd 55%,#8fa2b8 100%);display:flex;align-items:center;justify-content:center;padding:30px}
+  .hero-art svg{width:100%;max-width:380px}
+  @media (max-width:860px){.hero{grid-template-columns:1fr}.hero-art{display:none}.hero-text{padding:56px 22px}}
+
+  section{padding:76px 0}
+  .eyebrow{font-family:"Segoe UI",Roboto,Arial,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:var(--emerald);font-weight:700}
+  h2{font-size:34px;font-weight:normal;color:var(--deep);margin:8px 0 14px}
+  .lead{color:var(--muted);max-width:700px;margin:0 0 36px;font-size:17px}
+
+  /* About */
+  .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:3px solid var(--deep)}
+  .col{padding:28px 26px 10px 0;border-right:1px solid var(--line)}
+  .col + .col{padding-left:26px}
+  .col:last-child{border-right:0}
+  .col .num{font-size:42px;color:var(--emerald);line-height:1}
+  .col h3{font-weight:normal;font-size:21px;margin:12px 0 8px;color:var(--deep)}
+  .col p{color:var(--muted);margin:0;font-size:16px}
+  @media (max-width:800px){.cols{grid-template-columns:1fr}.col,.col + .col{padding:24px 0;border-right:0;border-bottom:1px solid var(--line)}}
+
+  /* License band */
+  .band{background:linear-gradient(120deg,#e3e8ef,#f6f8fa 50%,#dce3ec);color:var(--ink);border-top:1px solid var(--silver-2);border-bottom:1px solid var(--silver-2)}
+  .band .wrap{display:grid;grid-template-columns:auto 1fr;gap:36px;align-items:center}
+  .seal{width:120px;height:120px;border:3px solid var(--deep-2);border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--deep-2);background:radial-gradient(circle,#fff,#e6eaf0);font-family:"Segoe UI",Arial,sans-serif}
+  .seal b{font-size:30px;line-height:1}
+  .seal span{font-size:11px;letter-spacing:1px}
+  .band h2{color:var(--deep);margin-top:0}
+  .band p{color:var(--muted);margin:0;font-size:17px}
+  @media (max-width:640px){.band .wrap{grid-template-columns:1fr}}
+
+  /* Station */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:30px}
+  @media (max-width:900px){.stats{grid-template-columns:1fr 1fr}}@media (max-width:520px){.stats{grid-template-columns:1fr}}
+  .stat{background:linear-gradient(160deg,#ffffff,#e9edf2);border:1px solid var(--silver-2);border-radius:8px;padding:22px 20px;box-shadow:0 6px 18px rgba(29,63,114,.07)}
+  .stat b{display:block;font-family:"Segoe UI",Arial,sans-serif;font-size:28px;color:var(--deep-2)}
+  .stat span{font-family:"Segoe UI",Arial,sans-serif;font-size:14px;color:var(--muted)}
+  .timeline{border-left:3px solid var(--silver-2);margin:10px 0 0 6px;padding-left:24px}
+  .tl{position:relative;margin-bottom:22px}
+  .tl:before{content:"";position:absolute;left:-33px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--deep-2);border:3px solid #fff;box-shadow:0 0 0 2px var(--silver-2)}
+  .tl small{font-family:"Segoe UI",Arial,sans-serif;color:var(--emerald);font-weight:700;letter-spacing:1px;text-transform:uppercase;font-size:13px}
+  .tl p{margin:4px 0 0;color:var(--ink)}
+  .station-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:28px}
+  @media (max-width:860px){.station-grid{grid-template-columns:1fr}}
+
+  /* Requisites */
+  .req{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  @media (max-width:800px){.req{grid-template-columns:1fr}}
+  .card{background:#fff;border:1px solid var(--line);border-left:4px solid var(--emerald);padding:26px 28px}
+  .card h3{font-weight:normal;font-size:22px;color:var(--deep);margin:0 0 14px}
+  .kv{width:100%;border-collapse:collapse;font-size:15px}
+  .kv td{padding:9px 0;border-bottom:1px dashed var(--line);vertical-align:top}
+  .kv tr:last-child td{border-bottom:0}
+  .kv td:first-child{color:var(--muted);width:44%;padding-right:14px}
+  .kv td:last-child{font-weight:600;overflow-wrap:anywhere}
+
+  /* Documents */
+  .docs-wrap{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .tabs{display:flex;flex-wrap:wrap;gap:0;margin-bottom:18px;border-bottom:2px solid var(--line)}
+  .tab{background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;padding:12px 18px;cursor:pointer;font-size:15px;color:var(--muted);font-family:inherit}
+  .tab.active{color:var(--deep);border-color:var(--lime);font-weight:700}
+  .tab .cnt{display:inline-block;background:var(--paper);border-radius:10px;padding:0 7px;margin-left:6px;font-size:12px}
+  .search{width:100%;max-width:380px;padding:11px 14px;border:1px solid var(--line);border-radius:3px;font-size:15px;margin-bottom:18px}
+  .doc{display:flex;align-items:center;gap:16px;padding:15px 4px;border-bottom:1px solid var(--line);text-decoration:none}
+  .doc:hover{background:#eef4fc}
+  .doc .ext{flex:0 0 52px;height:52px;border:2px solid var(--emerald);color:var(--emerald);display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;text-transform:uppercase;border-radius:3px}
+  .ext.pdf{border-color:#c0392b;color:#c0392b}.ext.xls,.ext.xlsx{border-color:#2f855a;color:#2f855a}.ext.doc,.ext.docx{border-color:#2b6cb0;color:#2b6cb0}
+  .doc .meta{flex:1;min-width:0}
+  .doc .name{font-weight:600;color:var(--deep);overflow-wrap:anywhere}
+  .doc .sub{font-size:13px;color:var(--muted)}
+  .doc .go{font-size:14px;color:var(--emerald);font-weight:700;white-space:nowrap}
+  .empty{padding:34px 4px;color:var(--muted)}
+
+  /* Contacts */
+  .contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  @media (max-width:800px){.contact-grid{grid-template-columns:1fr}}
+  .ci{padding:24px 0;border-top:3px solid var(--lime)}
+  .ci small{display:block;color:var(--muted);font-family:"Segoe UI",Arial,sans-serif;font-size:13px;letter-spacing:1px;text-transform:uppercase;margin-bottom:8px}
+  .ci a,.ci span{font-size:19px;color:var(--deep);text-decoration:none}
+
+  .foot{background:linear-gradient(90deg,#d7dde5,#eceff3,#d7dde5);color:#4a5a6e;border-top:1px solid var(--silver-2);font-size:14px;padding:28px 0}
+  .foot .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+</style>
+</head>
+<body>
+
+<div class="topbar sans">
+  <div class="wrap">
+    <span>Україна, 54030, м. Миколаїв, проспект Центральний, буд. 93-Д, оф. 800</span>
+    <span><a href="tel:+380671575747">067-157-57-47</a> &nbsp;·&nbsp; <a href="mailto:enerdziingul@gmail.com">enerdziingul@gmail.com</a></span>
+  </div>
+</div>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="brand">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="1" y="1" width="38" height="38" rx="4" fill="#2a5fa8"/>
+        <rect x="11" y="9" width="18" height="24" rx="2" fill="none" stroke="#ffffff" stroke-width="2.2"/>
+        <rect x="16" y="6" width="8" height="3" rx="1" fill="#ffffff"/>
+        <path d="M21.5 13 15.5 22h4l-1.5 7 6-9h-4z" fill="#ffffff"/>
+      </svg>
+      <span><b>ІНГУЛ ЕНЕРДЖИ</b><small>Товариство з обмеженою відповідальністю</small></span>
+    </a>
+    <ul>
+      <li><a href="#about">Про компанію</a></li>
+      <li><a href="#station">Станція</a></li>
+      <li><a href="#license">Ліцензія</a></li>
+      <li><a href="#requisites">Реквізити</a></li>
+      <li><a href="#documents">Документи</a></li>
+      <li><a href="#contacts">Контакти</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-text">
+    <span class="tag">Ліцензія НКРЕКП №1799</span>
+    <h1>Сонячна електростанція з <em>системою накопичення енергії</em></h1>
+    <p>ТОВ «ІНГУЛ ЕНЕРДЖИ» — СЕС потужністю 1 529,28 кВт та установки зберігання енергії загальною потужністю 2 556 кВт у Миколаївській області.</p>
+    <a href="#station" class="btn">Про станцію</a>
+    <a href="#documents" class="btn line">Документи</a>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <svg viewBox="0 0 380 300">
+      <circle cx="300" cy="60" r="34" fill="#ffffff" opacity=".95"/>
+      <g stroke="#1d3f72" stroke-width="2.5" fill="none" opacity=".85">
+        <path d="M20 250 L80 175 L210 175 L165 250 Z"/><path d="M50 212 L188 212"/><path d="M123 175 L102 250"/><path d="M167 175 L134 250"/>
+      </g>
+      <g fill="none" stroke="#1d3f72" stroke-width="3">
+        <rect x="235" y="150" width="120" height="100" rx="6"/>
+        <path d="M235 183h120M235 216h120"/>
+      </g>
+      <g fill="#2a5fa8">
+        <rect x="248" y="160" width="14" height="14" rx="2"/><rect x="248" y="193" width="14" height="14" rx="2"/><rect x="248" y="226" width="14" height="14" rx="2"/>
+      </g>
+      <path d="M190 212 C210 212 215 200 235 200" stroke="#2a5fa8" stroke-width="3" fill="none" stroke-dasharray="6 5"/>
+    </svg>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <div class="eyebrow">Про компанію</div>
+    <h2>Енергія, коли вона потрібна</h2>
+    <p class="lead">Сонячна електростанція виробляє електроенергію вдень, а установки зберігання енергії накопичують її і віддають у мережу тоді, коли попит найвищий. Це підвищує стабільність енергосистеми та ефективність відновлюваної енергетики.</p>
+    <div class="cols">
+      <div class="col"><div class="num">01</div><h3>Зберігання енергії</h3><p>Ліцензована діяльність зі зберігання енергії відповідно до вимог НКРЕКП.</p></div>
+      <div class="col"><div class="num">02</div><h3>Підтримка енергосистеми</h3><p>Балансування навантаження та згладжування пікового попиту в мережі.</p></div>
+      <div class="col"><div class="num">03</div><h3>Прозорість</h3><p>Ліцензія, звітність та інші документи компанії публікуються у розділі «Документи».</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="station">
+  <div class="wrap">
+    <div class="eyebrow">Станція</div>
+    <h2>Сонячна електростанція з УЗЕ</h2>
+    <p class="lead">Станція розташована на території Мішково-Погорілівської сільської ради, Миколаївський район, Миколаївська область. Введена в експлуатацію у жовтні 2025 року.</p>
+    <div class="stats">
+      <div class="stat"><b>1 529,28 кВт</b><span>Встановлена потужність СЕС</span></div>
+      <div class="stat"><b>1 320 кВт</b><span>Потужність інверторів СЕС</span></div>
+      <div class="stat"><b>2 556 кВт</b><span>Потужність інверторів УЗЕ</span></div>
+      <div class="stat"><b>2 УЗЕ</b><span>по 4 472 кВт·год і 1 278 кВт кожна</span></div>
+    </div>
+    <div class="station-grid">
+      <div class="card">
+        <h3>Основні характеристики</h3>
+        <table class="kv">
+          <tr><td>Розташування</td><td>Мішково-Погорілівська сільська рада, Миколаївський р-н, Миколаївська обл.</td></tr>
+          <tr><td>Встановлена потужність СЕС</td><td>1 529,28 кВт</td></tr>
+          <tr><td>Потужність інверторів СЕС</td><td>1 320 кВт</td></tr>
+          <tr><td>Потужність інверторів УЗЕ</td><td>2 556 кВт</td></tr>
+          <tr><td>Установки зберігання енергії</td><td>2 × УЗЕ: ємність 4 472 кВт·год, потужність 1 278 кВт кожна</td></tr>
+          <tr><td>Введення в експлуатацію</td><td>Жовтень 2025 р.</td></tr>
+        </table>
+      </div>
+      <div>
+        <h3 style="font-weight:normal;font-size:22px;color:var(--deep);margin:0 0 14px">Етапи розвитку</h3>
+        <div class="timeline">
+          <div class="tl"><small>Жовтень 2025</small><p>Станцію введено в експлуатацію. У 2025 році на станції працювала одна УЗЕ ємністю 4 472 кВт·год і потужністю 1 278 кВт.</p></div>
+          <div class="tl"><small>Листопад 2025</small><p>Отримано ліцензію НКРЕКП №1799 на зберігання енергії (від 11.11.2025).</p></div>
+          <div class="tl"><small>Листопад 2026</small><p>Доставлено другу УЗЕ з аналогічними показниками: 4 472 кВт·год і 1 278 кВт.</p></div>
+          <div class="tl"><small>Грудень 2026</small><p>Ліцензія в редакції постанови НКРЕКП №1968 від 01.12.2026.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="license" class="band">
+  <div class="wrap">
+    <div class="seal"><span>ЛІЦЕНЗІЯ</span><b>№1799</b><span>НКРЕКП</span></div>
+    <div>
+      <h2>Ліцензія на зберігання енергії</h2>
+      <p>Ліцензія на право провадження господарської діяльності зі зберігання енергії №1799 від 11.11.2025 (у редакції постанови НКРЕКП №1968 від 01.12.2026).</p>
+    </div>
+  </div>
+</section>
+
+<section id="requisites">
+  <div class="wrap">
+    <div class="eyebrow">Реквізити</div>
+    <h2>Дані товариства</h2>
+    <p class="lead">Офіційні реквізити ТОВ «ІНГУЛ ЕНЕРДЖИ».</p>
+    <div class="req">
+      <div class="card">
+        <h3>Загальні відомості</h3>
+        <table class="kv">
+          <tr><td>Повне найменування</td><td>Товариство з обмеженою відповідальністю «ІНГУЛ ЕНЕРДЖИ»</td></tr>
+          <tr><td>Код ЄДРПОУ</td><td>44572843</td></tr>
+          <tr><td>Місцезнаходження</td><td>Україна, 54030, м. Миколаїв, проспект Центральний, буд. 93-Д, оф. 800</td></tr>
+          <tr><td>Директор</td><td>Юдін Віктор Сергійович</td></tr>
+        </table>
+      </div>
+      <div class="card">
+        <h3>Банківські та ліцензійні дані</h3>
+        <table class="kv">
+          <tr><td>Поточний рахунок (IBAN)</td><td>UA743003460000026004099547901</td></tr>
+          <tr><td>Банк</td><td>АТ «СЕНС БАНК»</td></tr>
+          <tr><td>Ліцензія</td><td>Зберігання енергії, №1799 від 11.11.2025</td></tr>
+          <tr><td>Чинна редакція</td><td>Постанова НКРЕКП №1968 від 01.12.2026</td></tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="documents" class="docs-wrap">
+  <div class="wrap">
+    <div class="eyebrow">Документи</div>
+    <h2>Документи компанії</h2>
+    <p class="lead">Натисніть на документ, щоб відкрити або завантажити його.</p>
+    <div class="tabs" id="tabs"></div>
+    <input class="search" id="search" type="search" placeholder="Пошук документа…">
+    <div id="doclist"><div class="empty">Завантаження списку документів…</div></div>
+  </div>
+</section>
+
+<section id="contacts">
+  <div class="wrap">
+    <div class="eyebrow">Контакти</div>
+    <h2>Зв’яжіться з нами</h2>
+    <div class="contact-grid">
+      <div class="ci"><small>Телефон</small><a href="tel:+380671575747">067-157-57-47</a></div>
+      <div class="ci"><small>Електронна пошта</small><a href="mailto:enerdziingul@gmail.com">enerdziingul@gmail.com</a></div>
+      <div class="ci"><small>Адреса</small><span>54030, м. Миколаїв, проспект Центральний, буд. 93-Д, оф. 800</span></div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© <span id="year"></span> ТОВ «ІНГУЛ ЕНЕРДЖИ» · код ЄДРПОУ 44572843</span>
+    <span>Ліцензія НКРЕКП №1799 від 11.11.2025</span>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   ДОКУМЕНТИ: на GitHub Pages сайт сам показує всі файли з папок
+   documents/license, documents/reports, documents/general.
+   Якщо автовизначення не спрацює — вкажіть owner/repo вручну.
+   ============================================================ */
+const CONFIG = { githubOwner: "", githubRepo: "", branch: "main" };
+const SECTIONS = [
+  { id:"license", label:"Ліцензія та дозволи" },
+  { id:"reports", label:"Звітність" },
+  { id:"general", label:"Інші документи" }
+];
+document.getElementById("year").textContent = new Date().getFullYear();
+
+function detectRepo(){
+  if (CONFIG.githubOwner && CONFIG.githubRepo) return {owner:CONFIG.githubOwner, repo:CONFIG.githubRepo};
+  const h = location.hostname;
+  if (!h.endsWith(".github.io")) return null;
+  const owner = h.replace(".github.io","");
+  const seg = location.pathname.split("/").filter(Boolean)[0];
+  return {owner, repo: (seg && !seg.includes(".")) ? seg : h};
+}
+const hidden = n => n.startsWith(".") || n.startsWith("_");
+const extOf = n => (n.match(/\.([a-z0-9]+)$/i)||[,""])[1].toLowerCase();
+const prettyName = n => n.replace(/\.[^.]+$/,"").replace(/^\d{4}-\d{2}-\d{2}[ _-]*/,"").replace(/_+/g," ").trim() || n;
+function dateOf(n){ const m=n.match(/^(\d{4})-(\d{2})-(\d{2})/); return m?`${m[3]}.${m[2]}.${m[1]}`:""; }
+function sizeStr(b){ if(b==null) return ""; if(b<1024) return b+" Б"; if(b<1048576) return Math.round(b/1024)+" КБ"; return (b/1048576).toFixed(1).replace(".",",")+" МБ"; }
+
+async function loadManifest(){
+  try{ const r=await fetch("documents/documents.json",{cache:"no-store"}); if(r.ok) return await r.json(); }catch(e){}
+  return {};
+}
+async function loadFromGitHub(repo, section){
+  const r = await fetch(`https://api.github.com/repos/${repo.owner}/${repo.repo}/contents/documents/${section}?ref=${CONFIG.branch}`,{cache:"no-store"});
+  if(!r.ok) throw new Error("GitHub API "+r.status);
+  return (await r.json()).filter(i=>i.type==="file" && !hidden(i.name)).map(i=>({file:i.name,size:i.size}));
+}
+
+let DATA={}, current=SECTIONS[0].id;
+async function init(){
+  const manifest = await loadManifest(), repo = detectRepo();
+  for(const s of SECTIONS){
+    let list=null;
+    if(repo){ try{ list=await loadFromGitHub(repo,s.id); }catch(e){ console.warn(e); } }
+    if(!list) list=(manifest[s.id]||[]).map(d=>({...d}));
+    const meta={}; (manifest[s.id]||[]).forEach(d=>meta[d.file]=d);
+    DATA[s.id]=list.map(d=>{ const m=meta[d.file]||{}; return {
+      file:d.file, url:d.url||`documents/${s.id}/${encodeURIComponent(d.file)}`,
+      title:m.title||d.title||prettyName(d.file), date:m.date||d.date||dateOf(d.file), size:d.size };
+    }).sort((a,b)=>b.file.localeCompare(a.file,"uk"));
+  }
+  renderTabs(); render();
+}
+function renderTabs(){
+  const t=document.getElementById("tabs"); t.innerHTML="";
+  SECTIONS.forEach(s=>{ const b=document.createElement("button");
+    b.className="tab"+(s.id===current?" active":"");
+    b.innerHTML=`${s.label}<span class="cnt">${(DATA[s.id]||[]).length}</span>`;
+    b.onclick=()=>{current=s.id;renderTabs();render();}; t.appendChild(b); });
+}
+function render(){
+  const q=document.getElementById("search").value.trim().toLowerCase(), box=document.getElementById("doclist");
+  const list=(DATA[current]||[]).filter(d=>!q||d.title.toLowerCase().includes(q)||d.file.toLowerCase().includes(q));
+  if(!list.length){ box.innerHTML=`<div class="empty">${q?"Нічого не знайдено.":"Документи ще не додано."}</div>`; return; }
+  box.innerHTML="";
+  list.forEach(d=>{ const e=extOf(d.file), a=document.createElement("a");
+    a.className="doc"; a.href=d.url; a.target="_blank"; a.rel="noopener";
+    a.innerHTML=`<div class="ext ${e}"></div><div class="meta"><div class="name"></div><div class="sub"></div></div><div class="go">Відкрити →</div>`;
+    a.querySelector(".ext").textContent=e||"файл";
+    a.querySelector(".name").textContent=d.title;
+    a.querySelector(".sub").textContent=[d.date,e.toUpperCase(),sizeStr(d.size)].filter(Boolean).join(" · ");
+    box.appendChild(a); });
+}
+document.getElementById("search").addEventListener("input",render);
+init();
+</script>
+</body>
+</html>
